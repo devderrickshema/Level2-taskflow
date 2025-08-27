@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-primary-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:from-primary-600 hover:to-primary-700 transform hover:scale-105 transition-all duration-300 shadow-glow;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-50 hover:shadow-medium transform hover:scale-105 transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-white p-8 rounded-3xl shadow-soft hover:shadow-large transition-all duration-500 transform hover:-translate-y-3 border border-gray-100;
+  }
+  
+  .feature-icon {
+    @apply w-20 h-20 bg-gradient-to-br from-primary to-primary-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl shadow-glow;
+  }
+  
+  .section-title {
+    @apply text-5xl md:text-6xl font-bold text-center mb-16 text-gray-900;
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-primary via-primary-600 to-primary-700;
+  }
+  
+  .welcome-badge {
+    @apply inline-block px-4 py-2 bg-white bg-opacity-20 backdrop-blur-sm rounded-full text-sm font-medium;
+  }
+  
+  .pricing-badge {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .feature-highlight {
+    @apply group relative bg-white p-8 rounded-3xl shadow-soft hover:shadow-large transition-all duration-500 transform hover:-translate-y-3 border border-gray-100;
+  }
+}
+
+/* Custom utility styles */
+@layer utilities {
+  .animate-section {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+  }
+  
+  .animate-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .text-shadow {
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  .backdrop-blur-glass {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  .gradient-text {
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .floating-elements {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .stagger-animation {
+    animation-delay: calc(var(--stagger) * 0.1s);
+  }
+}
+
+/* Animation keyframes */
+@keyframes ripple-animation {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* Button ripple effect */
+button {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(0);
+  animation: ripple-animation 0.6s linear;
+  pointer-events: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
+}
+
+/* Loading animation */
+.loading-spinner {
+  @apply inline-block w-8 h-8 border-4 border-current border-r-transparent rounded-full animate-spin;
+}
+
+/* Glassmorphism effects */
+.glass {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Hover glow effects */
+.glow-on-hover:hover {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+}
+
+/* Parallax container */
+.parallax {
+  transform: translateZ(0);
+  will-change: transform;
+}

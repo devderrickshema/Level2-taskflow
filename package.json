@@ -1,0 +1,25 @@
+{
+  "name": "taskflow-landing",
+  "version": "1.0.0",
+  "description": "Task Flow - Modern Task Management App Landing Page",
+  "main": "index.html",
+  "scripts": {
+    "build-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "keywords": [
+    "tailwindcss",
+    "landing-page",
+    "task-management",
+    "responsive"
+  ],
+  "author": "Task Flow Team",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.3.6",
+    "@tailwindcss/forms": "^0.5.7",
+    "@tailwindcss/typography": "^0.5.10"
+  },
+  "dependencies": {}
+}

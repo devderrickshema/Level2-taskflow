@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Flow - Organize Your Life</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800">
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen gradient-bg text-white flex items-center justify-center px-4 animate-section relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-white rounded-full mix-blend-multiply filter blur-xl animate-pulse-slow"></div>
+            <div class="absolute top-40 right-10 w-96 h-96 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl animate-pulse-slow" style="animation-delay: 2s;"></div>
+            <div class="absolute bottom-20 left-1/2 w-80 h-80 bg-blue-300 rounded-full mix-blend-multiply filter blur-xl animate-pulse-slow" style="animation-delay: 4s;"></div>
+        </div>
+        
+        <div class="text-center max-w-5xl mx-auto relative z-10">
+            <div class="mb-6">
+                <span class="inline-block px-4 py-2 bg-white bg-opacity-20 backdrop-blur-sm rounded-full text-sm font-medium mb-4 animate-fade-in-up">
+                    ✨ Welcome to the future of productivity
+                </span>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-bold mb-6 animate-fade-in-up text-shadow">
+                Task Flow
+            </h1>
+            <p class="text-2xl md:text-3xl mb-4 opacity-95 animate-fade-in-up font-light leading-relaxed" style="animation-delay: 0.2s;">
+                Transform chaos into clarity
+            </p>
+            <p class="text-lg md:text-xl mb-12 opacity-80 animate-fade-in-up max-w-3xl mx-auto leading-relaxed" style="animation-delay: 0.3s;">
+                Join thousands of professionals who've discovered the joy of effortless organization. Your most productive self is just one click away.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up" style="animation-delay: 0.4s;">
+                <button class="btn-secondary glow-on-hover group">
+                    <span class="flex items-center">
+                        Start Your Journey Free
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                    </span>
+                </button>
+                <button class="px-8 py-4 border-2 border-white border-opacity-50 rounded-full text-lg font-medium hover:bg-white hover:bg-opacity-10 transition duration-300 backdrop-blur-sm">
+                    <span class="flex items-center">
+                        <i class="fas fa-play mr-2"></i>
+                        Watch Demo
+                    </span>
+                </button>
+            </div>
+            
+            <div class="mt-16 animate-fade-in-up" style="animation-delay: 0.6s;">
+                <p class="text-sm opacity-70 mb-4">Trusted by teams at</p>
+                <div class="flex justify-center items-center space-x-8 opacity-60">
+                    <div class="px-4 py-2 bg-white bg-opacity-10 rounded-lg backdrop-blur-sm">Google</div>
+                    <div class="px-4 py-2 bg-white bg-opacity-10 rounded-lg backdrop-blur-sm">Microsoft</div>
+                    <div class="px-4 py-2 bg-white bg-opacity-10 rounded-lg backdrop-blur-sm">Spotify</div>
+                    <div class="px-4 py-2 bg-white bg-opacity-10 rounded-lg backdrop-blur-sm">Airbnb</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-white border-opacity-50 rounded-full flex justify-center">
+                <div class="w-1 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 px-4 bg-gradient-to-br from-gray-50 to-white animate-section">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <span class="inline-block px-4 py-2 bg-primary bg-opacity-10 text-primary rounded-full text-sm font-medium mb-4">
+                    🚀 Powerful Features
+                </span>
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 text-gray-900">
+                    Everything you need to
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-600">succeed</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Discover the tools that will transform how you work, collaborate, and achieve your goals
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <!-- Feature 1 -->
+                <div class="group relative bg-white p-8 rounded-3xl shadow-soft hover:shadow-large transition-all duration-500 transform hover:-translate-y-3 border border-gray-100 hover:border-primary-200">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary-50 to-purple-50 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10 text-center">
+                        <div class="w-20 h-20 bg-gradient-to-br from-primary to-primary-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-glow">
+                            <i class="fas fa-brain text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900 group-hover:text-primary transition-colors duration-300">AI-Powered Intelligence</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Let artificial intelligence learn your patterns and automatically organize your tasks for maximum productivity.
+                        </p>
+                        <div class="text-primary font-medium group-hover:underline">Learn more →</div>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="group relative bg-white p-8 rounded-3xl shadow-soft hover:shadow-large transition-all duration-500 transform hover:-translate-y-3 border border-gray-100 hover:border-primary-200">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary-50 to-purple-50 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10 text-center">
+                        <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-glow">
+                            <i class="fas fa-users text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900 group-hover:text-primary transition-colors duration-300">Seamless Collaboration</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Work together effortlessly with real-time updates, shared workspaces, and instant communication.
+                        </p>
+                        <div class="text-primary font-medium group-hover:underline">Explore collaboration →</div>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="group relative bg-white p-8 rounded-3xl shadow-soft hover:shadow-large transition-all duration-500 transform hover:-translate-y-3 border border-gray-100 hover:border-primary-200">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary-50 to-purple-50 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10 text-center">
+                        <div class="w-20 h-20 bg-gradient-to-br from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-glow">
+                            <i class="fas fa-chart-line text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900 group-hover:text-primary transition-colors duration-300">Insightful Analytics</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Get actionable insights into your productivity patterns and optimize your workflow for peak performance.
+                        </p>
+                        <div class="text-primary font-medium group-hover:underline">View analytics →</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 px-4 bg-gray-900 text-white animate-section relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 25% 25%, white 2px, transparent 2px); background-size: 50px 50px;"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-20">
+                <span class="inline-block px-4 py-2 bg-primary bg-opacity-20 text-primary-200 rounded-full text-sm font-medium mb-4">
+                    💬 Customer Stories
+                </span>
+                <h2 class="text-5xl md:text-6xl font-bold mb-6">
+                    Loved by
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-300 to-purple-300">thousands</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                    See how Task Flow is transforming productivity for teams and individuals worldwide
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <!-- Review 1 -->
+                <div class="group relative bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-3xl border border-white border-opacity-20 hover:bg-opacity-20 transition-all duration-500 transform hover:-translate-y-2">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary-500 to-purple-500 rounded-3xl opacity-0 group-hover:opacity-10 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex text-yellow-400 mb-6 text-lg">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-100 mb-8 text-lg leading-relaxed">
+                            "Task Flow didn't just change how I work, it changed how I think about productivity. I actually look forward to organizing my day now!"
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-14 h-14 bg-gradient-to-br from-primary to-primary-600 rounded-full flex items-center justify-center text-white font-bold mr-4 text-lg">
+                                M.A
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-lg">Mars AUBIN</p>
+                                <p class="text-gray-300">Dental Surgeon</p>
+                                <div class="flex items-center mt-2 text-sm text-gray-400">
+                                    <i class="fab fa-linkedin mr-1"></i>
+                                    <span>Verified Purchase</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="group relative bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-3xl border border-white border-opacity-20 hover:bg-opacity-20 transition-all duration-500 transform hover:-translate-y-2">
+                    <div class="absolute inset-0 bg-gradient-to-br from-green-500 to-emerald-500 rounded-3xl opacity-0 group-hover:opacity-10 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex text-yellow-400 mb-6 text-lg">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-100 mb-8 text-lg leading-relaxed">
+                            "Our team's productivity skyrocketed by 40%! The collaboration features make remote work feel like we're in the same room."
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-full flex items-center justify-center text-white font-bold mr-4 text-lg">
+                                M.S
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-lg">Marvin SHEMA</p>
+                                <p class="text-gray-300">Project Lead @ Norrsken</p>
+                                <div class="flex items-center mt-2 text-sm text-gray-400">
+                                    <i class="fas fa-trophy mr-1"></i>
+                                    <span>Power User</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="group relative bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-3xl border border-white border-opacity-20 hover:bg-opacity-20 transition-all duration-500 transform hover:-translate-y-2">
+                    <div class="absolute inset-0 bg-gradient-to-br from-orange-500 to-red-500 rounded-3xl opacity-0 group-hover:opacity-10 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex text-yellow-400 mb-6 text-lg">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-100 mb-8 text-lg leading-relaxed">
+                            "Finally, a tool that's powerful yet simple. Task Flow gets out of my way and lets me focus on what matters most—creating amazing work."
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-14 h-14 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center text-white font-bold mr-4 text-lg">
+                                I.G
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-lg">Ines GATESI</p>
+                                <p class="text-gray-300">Student & Freelancer</p>
+                                <div class="flex items-center mt-2 text-sm text-gray-400">
+                                    <i class="fas fa-heart mr-1"></i>
+                                    <span>3+ Years User</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 px-4 bg-gradient-to-br from-primary-50 via-white to-purple-50 animate-section">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <span class="inline-block px-4 py-2 bg-primary bg-opacity-10 text-primary rounded-full text-sm font-medium mb-4">
+                    💰 Simple Pricing
+                </span>
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 text-gray-900">
+                    Start free,
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-600">scale as you grow</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
+                    Choose the perfect plan for your productivity journey. Upgrade or downgrade anytime.
+                </p>
+                <div class="inline-flex items-center bg-white rounded-full p-1 shadow-soft">
+                    <button class="px-6 py-2 rounded-full bg-primary text-white text-sm font-medium">Monthly</button>
+                    <button class="px-6 py-2 rounded-full text-gray-600 text-sm font-medium">Yearly (Save 20%)</button>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <!-- Free Plan -->
+                <div class="group relative bg-white p-8 rounded-3xl shadow-soft hover:shadow-large transition-all duration-500 transform hover:-translate-y-3 border border-gray-100">
+                    <div class="text-center mb-8">
+                        <div class="inline-block px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-sm font-medium mb-4">
+                            Perfect to start
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4 text-gray-900">Free Forever</h3>
+                        <div class="text-5xl font-bold text-gray-900 mb-2">$0</div>
+                        <p class="text-gray-500">No credit card required</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Up to 10 personal tasks</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Basic organization tools</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Mobile & desktop apps</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Email support</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-gray-900 text-white py-4 rounded-full font-semibold hover:bg-gray-800 transition duration-300 group-hover:scale-105">
+                        Start Free Today
+                    </button>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="group relative bg-white p-8 rounded-3xl shadow-large hover:shadow-xl transition-all duration-500 transform hover:-translate-y-4 border-2 border-primary scale-105">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-primary to-purple-600 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        ⭐ Most Popular
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary-50 to-purple-50 rounded-3xl opacity-50"></div>
+                    <div class="relative z-10">
+                        <div class="text-center mb-8">
+                            <div class="inline-block px-3 py-1 bg-primary bg-opacity-10 text-primary rounded-full text-sm font-medium mb-4">
+                                Best value
+                            </div>
+                            <h3 class="text-3xl font-bold mb-4 text-gray-900">Pro</h3>
+                            <div class="text-5xl font-bold text-primary mb-2">$9.99</div>
+                            <p class="text-gray-500">per month, billed monthly</p>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center">
+                                <div class="w-5 h-5 bg-primary rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <span class="text-gray-700 font-medium">Everything in Free, plus:</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-5 h-5 bg-primary rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <span class="text-gray-700">Unlimited tasks & projects</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-5 h-5 bg-primary rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <span class="text-gray-700">AI-powered smart organization</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-5 h-5 bg-primary rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <span class="text-gray-700">Advanced analytics & insights</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-5 h-5 bg-primary rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-check text-white text-xs"></i>
+                                </div>
+                                <span class="text-gray-700">Priority support</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-gradient-to-r from-primary to-purple-600 text-white py-4 rounded-full font-semibold hover:from-primary-600 hover:to-purple-700 transition duration-300 transform group-hover:scale-105 shadow-glow">
+                            Start 14-Day Free Trial
+                        </button>
+                        <p class="text-center text-sm text-gray-500 mt-3">No credit card required</p>
+                    </div>
+                </div>
+
+                <!-- Team Plan -->
+                <div class="group relative bg-white p-8 rounded-3xl shadow-soft hover:shadow-large transition-all duration-500 transform hover:-translate-y-3 border border-gray-100">
+                    <div class="text-center mb-8">
+                        <div class="inline-block px-3 py-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-full text-sm font-medium mb-4">
+                            For growing teams
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4 text-gray-900">Team</h3>
+                        <div class="text-5xl font-bold text-gray-900 mb-2">$19.99</div>
+                        <p class="text-gray-500">per month, up to 10 users</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">Everything in Pro, plus:</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Real-time team collaboration</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Advanced team analytics</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Admin controls & permissions</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <span class="text-gray-700">Dedicated account manager</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-gradient-to-r from-gray-800 to-gray-900 text-white py-4 rounded-full font-semibold hover:from-gray-900 hover:to-black transition duration-300 transform group-hover:scale-105">
+                        Start Team Trial
+                    </button>
+                    <p class="text-center text-sm text-gray-500 mt-3">14-day free trial</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-24 px-4 bg-gradient-to-r from-primary via-purple-600 to-primary text-white relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-10 left-10 w-32 h-32 bg-white rounded-full animate-pulse-slow"></div>
+            <div class="absolute bottom-10 right-10 w-48 h-48 bg-purple-300 rounded-full animate-pulse-slow" style="animation-delay: 2s;"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-white rounded-full opacity-10 animate-pulse-slow" style="animation-delay: 4s;"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h2 class="text-5xl md:text-6xl font-bold mb-6">
+                Ready to transform your productivity?
+            </h2>
+            <p class="text-xl md:text-2xl mb-12 opacity-90 leading-relaxed">
+                Join over 50,000 professionals who've already discovered the joy of organized, stress-free productivity.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-12">
+                <button class="btn-secondary group text-lg px-10 py-5">
+                    <span class="flex items-center">
+                        Start Your Free Journey
+                        <i class="fas fa-rocket ml-3 group-hover:translate-x-1 transition-transform duration-300"></i>
+                    </span>
+                </button>
+                <div class="flex items-center text-white text-opacity-80">
+                    <i class="fas fa-shield-alt mr-2"></i>
+                    <span>No credit card • 14-day free trial • Cancel anytime</span>
+                </div>
+            </div>
+            
+            <!-- Social Proof -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 opacity-70">
+                <div class="text-center">
+                    <div class="text-3xl font-bold">50K+</div>
+                    <div class="text-sm">Active Users</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold">4.9/5</div>
+                    <div class="text-sm">User Rating</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold">99.9%</div>
+                    <div class="text-sm">Uptime</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold">24/7</div>
+                    <div class="text-sm">Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">Task Flow</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Empowering individuals and teams to achieve more through intelligent task management and seamless collaboration.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-primary-dark transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-primary-dark transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-primary-dark transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-primary-dark transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <a href="mailto:elevvo@taskflow.com" class="hover:text-white transition duration-300">elevvo@taskflow.com</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            <a href="tel:+250788888888" class="hover:text-white transition duration-300">+250 (788) 888-888</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3"></i>
+                            <span>RWANDA, RW</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="#features" class="hover:text-white transition duration-300">Features</a></li>
+                        <li><a href="#pricing" class="hover:text-white transition duration-300">Pricing</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Task Flow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Scroll Animations -->
+    <script src="script.js"></script>
+</body>
+</html>
