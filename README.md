@@ -1,6 +1,8 @@
-# Task Flow - Modern Task Management Landing Page
+# Task Flow - Modern Task Management Landing Page (Internship Project at Elevvo)
 
-A beautiful, responsive landing page for Task Flow, a fictional task management application. Built with modern web technologies and designed for optimal user engagement.
+
+A beautiful, responsive landing page for Task Flow, a fictional task management application. Developed during my **internship at Elevvo**, using modern web technologies and designed for optimal user engagement.
+
 
 ## 🚀 Features
 
@@ -74,8 +76,8 @@ A beautiful, responsive landing page for Task Flow, a fictional task management 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/taskflow-landing-page.git
-cd taskflow-landing-page
+git clone https://github.com/devderrickshema/Level2-taskflow.git
+cd Level2-taskflow.git
 ```
 
 2. Install dependencies:
@@ -148,10 +150,6 @@ Custom animations are defined in `src/input.css` and can be modified as needed.
 ### Content
 All content can be updated directly in `index.html` while maintaining the existing structure.
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## 🤝 Contributing
 
 1. Fork the project
@@ -164,6 +162,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For questions or suggestions, please open an issue on GitHub.
 
+## 🙏 Acknowledgements
+This project was completed as part of my internship at **Elevvo**, where I worked on frontend web development for real-world applications.
+
 ---
 
-**Task Flow** - Transforming productivity, one task at a time. ✨
+**Task Flow** - Transforming productivity, one task at a time. 
